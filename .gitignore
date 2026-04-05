@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Build output (electron-vite + electron-builder)
+out/
+dist/
+
+# Environment / secrets — never commit real API keys
+.env
+.env.local
+.env.*.local
+
+# Native build artifacts (rebuild with npm run rebuild-native)
+native/build/
+native/**/*.node
+
+# Logs & OS
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Test / coverage
+coverage/
